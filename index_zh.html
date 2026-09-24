@@ -4,37 +4,246 @@
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <title>关源伸 | Yuanshen Guan</title>
+  <meta name="description" content="关源伸，中国科学技术大学博士生，研究生成模型对齐、HDR 成像与长视频理解。">
+  <meta name="theme-color" content="#174f46">
+  <link rel="alternate" hreflang="en" href="https://guanys-dar.github.io/guanys/">
+  <link rel="alternate" hreflang="zh-CN" href="https://guanys-dar.github.io/guanys/index_zh.html">
+  <script src="site.js" defer></script>
   <meta name="author" content="Yuanshen Guan">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20260924-3">
 </head>
 
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">跳至正文</a>
+  <div class="site-header"><nav class="site-nav" aria-label="主导航"><a class="wordmark" href="#top">YG<span> / 关源伸</span></a><div class="nav-links"><a href="#research">研究</a><a href="#publications">论文</a><a href="#background">经历</a></div></nav></div>
   <div class="container">
 
     <!-- Hero -->
-    <header class="hero">
-      <img class="hero-photo" src="images/me.JPG" alt="关源伸">
+    <header class="hero" id="about">
+      <img class="hero-photo" width="240" height="280" src="images/me.JPG" alt="关源伸">
       <div class="hero-info">
+        <p class="eyebrow">中国科学技术大学 · 博士研究生</p>
         <h1 class="hero-name">关源伸</h1>
         <p class="hero-bio">
-          中国科学技术大学信息与通信工程专业博士生，导师为熊志伟教授。曾在快手可灵 AI 团队与华为诺亚方舟实验室实习。
+          中国科学技术大学信息与通信工程专业博士生，导师为熊志伟教授。曾在 Kling AI 与华为诺亚方舟实验室实习。
         </p>
         <p class="hero-bio">
-          研究方向为生成模型对齐，包括物理信号对齐（动态范围、无限视场角）、人类偏好对齐（测试时扩散强化学习）与事实推理对齐（长视频理解智能体系统）。
+          研究方向为生成模型对齐，包括物理信号对齐（动态范围、无限视场角）、人类偏好对齐（潜空间奖励建模与 on-policy distillation）与事实推理对齐（长视频理解智能体与情感计算）。
         </p>
         <div class="hero-links">
           <a href="mailto:guanys@mail.ustc.edu.cn">邮箱</a>
-          <a href="%E7%AE%80%E5%8E%86-%E5%85%B3%E6%BA%90%E4%BC%B8.pdf">简历</a>
+
           <a href="https://github.com/Guanys-dar">GitHub</a>
-          <a href="index.html">English</a>
+          <a href="index.html" lang="en" hreflang="en">English</a>
         </div>
       </div>
     </header>
+<main id="main"><section class="research-section" id="research" aria-labelledby="research-title"><div class="section-heading"><p class="eyebrow">研究方向</p><h2 id="research-title">生成式对齐</h2></div><div class="research-grid"><a class="research-item" href="#publications" data-topic="preference"><span class="research-number">01 /</span><h3>偏好对齐 <span aria-hidden="true">↗</span></h3><p>潜空间奖励建模与扩散模型偏好对齐。</p></a><a class="research-item" href="#publications" data-topic="reasoning"><span class="research-number">02 /</span><h3>推理与情感计算 <span aria-hidden="true">↗</span></h3><p>长视频理解、证据驱动的智能体与情感计算。</p></a><a class="research-item" href="#publications" data-topic="physic"><span class="research-number">03 /</span><h3>物理信号 <span aria-hidden="true">↗</span></h3><p>高动态范围成像与无限视场生成。</p></a></div></section>
+
+    <!-- Publications -->
+    <section class="section" id="publications">
+      <h2 class="section-title">论文发表</h2>
+<div class="publication-tools" hidden><div class="filter-buttons" role="group" aria-label="按研究方向筛选"><button type="button" data-filter="all" aria-pressed="true">All work</button><button type="button" data-filter="preference" aria-pressed="false">Preference</button><button type="button" data-filter="reasoning" aria-pressed="false">Reasoning</button><button type="button" data-filter="physic" aria-pressed="false">Physic</button><button type="button" data-filter="optical" aria-pressed="false">Optical</button></div><label class="search-label">搜索论文<input type="search" id="publication-search" placeholder="标题、作者或会议…"></label><p class="result-count" role="status" aria-live="polite"></p></div><p class="empty-state" hidden>暂无匹配论文，请尝试其他关键词或方向。</p>
+
+      <div class="pub-group" data-category="preference">Preference</div>
+
+      <div class="pub-card highlight" data-category="preference">
+        <div class="pub-body">
+          <span class="pub-venue">ICLR 2027 投稿</span>
+          <h3 class="pub-title"><a href="https://openreview.net/forum?id=mcW0WyMKWW">Latent Reward Registers for Diffusion Preference Alignment</a></h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, Z. Feng, C. Song, Z. Xiong, P. Sun</div>
+          <p class="pub-note">DiT 生成式预训练支持潜空间奖励建模与去噪轨迹信用分配。</p>
+          <p class="pub-desc"><a href="https://openreview.net/pdf?id=mcW0WyMKWW">PDF</a> · <a href="https://github.com/Guanys-dar/latent-reward-register">代码与权重（待发布）</a></p>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            扩散模型的人类偏好对齐通常依赖对最终生成样本计算的稀疏终端奖励，导致去噪过程中的时序信用分配难题。我们提出 Latent Reward Registers，直接从中间含噪潜变量估计终端偏好。可学习、无位置约束的 register tokens 作为辅助读取路径附加到冻结的 Diffusion Transformer（DiT），在不改变生成器隐藏状态或速度场的前提下提取偏好信号。由此构建覆盖完整去噪轨迹的稠密、可微奖励场，并支持两种对齐策略。训练阶段，Reward-Gradient On-Policy Distillation（RG-OPD）在当前生成器访问的状态上将奖励场转化为逐步目标，以直接的 on-policy distillation 替代依赖大量 rollout 的策略梯度。推理阶段，Reward-Guided Sampling（RGS）通过幅度匹配的奖励梯度修正引导生成轨迹，无需更新参数。实验表明，在高噪声水平（t=0.8）下，该方法在参与评估的潜空间奖励模型中取得最高的成对偏好判别准确率。RG-OPD 超越在线强化学习基线，并将 GPU 小时数最多减少 33 倍；RGS 相较免训练基线取得显著奖励提升，并实现良好的奖励与质量平衡。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-group" data-category="reasoning">Reasoning</div>
+
+      <div class="pub-card highlight" data-category="reasoning">
+        <div class="pub-body">
+          <span class="pub-venue">ECCV 2026</span>
+          <h3 class="pub-title">Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding</h3>
+          <div class="pub-authors">S. Chen, Y. Chen*, <strong>Y. Guan*</strong>, Z. Cheng, Z. Zhang, S. Qin, B. Xia, J. Li, W. Yang, F. Ma</div>
+          <p class="pub-note">视觉证据与阶段解耦强化学习支持可靠的自我纠错。</p>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出面向长视频理解的证据驱动自纠错框架；动态视觉证据检索可打破幻觉的自我强化循环，并通过阶段解耦 GRPO 解决长轨迹的信用分配问题，在 VideoMME 和
+            LongVideoBench 上取得 SOTA 性能。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="reasoning">
+        <div class="pub-body">
+          <span class="pub-venue">ICLR 2027 投稿</span>
+          <h3 class="pub-title"><a href="https://openreview.net/forum?id=QiA1kAVyWR">OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing</a></h3>
+          <div class="pub-authors">Z. Cheng, S. Chen, B. Yang, <strong>Y. Guan</strong>, J. Chen, Hongboxu, Z. Lian, X. Peng, F. Ma, L. Cui</div>
+          <p class="pub-note">以推理依据为教师特权信息，在学生自身轨迹上提供稠密监督。</p>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            多模态大语言模型（MLLM）的复杂推理任务强化学习（RL）通常依赖最终答案的正确性，仅提供序列级结果奖励。在涉及人的状态、情绪、意图与行为的任务中，真实标签只能指明目标结果，无法说明哪些异构多模态证据支持该结果，因而难以为推理轨迹中的信用分配提供充分监督。多模态思维链（CoT）推理依据能够补充缺失的过程级监督，但相关线索分散于不同模态，且人的相关因素往往具有主观性，导致专家标注难以规模化。因此，仅使用标签的监督微调可能鼓励捷径学习，而直接模仿合成思维链则可能传播其中的错误，并使学生模型接触偏离其自身 rollout 分布的轨迹。为解决这些问题，我们提出 OmniOPSD，一种以推理依据为特权信息的 on-policy distillation 框架：将前沿模型生成、注重证据的推理依据作为仅教师可见的特权上下文，而非学生的模仿目标。学生根据原始多模态输入生成轨迹，获得特权推理依据的本地教师则逐 token 评估同一条学生生成轨迹，并提供稠密的分布监督。OmniOPSD 在补充稀疏结果奖励的同时，保留学生的 on-policy 轨迹分布，并避免直接模仿前沿模型的输出。实验表明，OmniOPSD 在 MER-UniBench 上取得新的最优结果，在 MME-Emotion 上获得最高的识别得分，且思维链得分接近前沿模型，体现了以推理依据为特权信息的 on-policy 监督对情感计算理解与推理的价值。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-group" data-category="physic">Physic</div>
+
+      <div class="pub-card highlight" data-category="physic">
+        <div class="pub-body">
+          <span class="pub-venue">ACM TOG</span>
+          <h3 class="pub-title">Versatile HDR Video Generation</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, P. Liu, J. Xia, S. Sun, Y. Li, Z. Liang, R. Xu, C. Chen, D. Song, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出一种 HDR 视频生成范式，将内容生成与动态范围扩展解耦，通过共享早期生成轨迹实现严格时空对齐，利用 token 级缓存获得 3
+            倍加速，并在无需额外优化的情况下统一多种视频生成任务。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card highlight" data-category="physic">
+        <div class="pub-body">
+          <span class="pub-venue">ICCV 2025</span>
+          <h3 class="pub-title">HDR Image Generation via Gain Map Decomposed Diffusion</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, Y. Liao, M. Yao, L. Wang, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出基于 Gain Map 分解扩散的文本到 HDR 图像生成模型；兼容 ControlNet 与主流 Stable Diffusion 插件，并支持 4K SDR 到 HDR 的生成式转换。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="physic">
+        <div class="pub-body">
+          <span class="pub-venue">ICLR 2026</span>
+          <h3 class="pub-title">Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion</h3>
+          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出结合潜在采样的球面扩散模型，以显式控制视角、视场角和分辨率；统一透视图、全景图和鱼眼图像合成，并提升纹理细节与几何一致性。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="physic">
+        <div class="pub-body">
+          <span class="pub-venue">预印本</span>
+          <h3 class="pub-title">Pano-OPSD: Scaling Panorama Generation via On-Policy Self-Distillation</h3>
+          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            旨在利用大规模文本-图像数据扩展全景图生成能力。方法通过扩展 OPSD，以透视图像条件增强全景生成器并构建
+            Self-teacher，将大规模文本-图像数据中的丰富语义与复杂视觉纹理迁移至全景生成。四步生成质量已超过五十步生成质量，Scaling 实验正在进行中。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-group" data-category="optical">Optical</div>
+
+      <div class="pub-card highlight" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">CVPR 2026</span>
+          <h3 class="pub-title">FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, C. Chen, Y. Liao, D. Song, F. Song, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出基于彩色 Gain Map 的结构化逆色调映射框架，用于联合恢复动态范围与广色域；动态双边网格和可学习 3D LUT 分别反演局部与全局退化，在 4K 分辨率下达到
+            6.2 ms 推理速度，并带来 +1.4 dB PQ-PSNR 提升。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card highlight" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">ACM MM 2023</span>
+          <h3 class="pub-title">Mutual-Guided Dynamic Network for Image Fusion</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, L. Wang, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            在统一的图像融合框架中结合动态卷积与互信息约束，在多焦点、多曝光、RGB-红外、RGB-深度以及 HDR 去鬼影等基准上取得 SOTA 结果。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">ICLR 2025</span>
+          <h3 class="pub-title">Learning Gain Map for Inverse Tone Mapping</h3>
+          <div class="pub-authors">Y. Liao, <strong>Y. Guan</strong>, R. Xu, J. Li, S. Sun, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出首个直接学习 Gain Map 的逆色调映射模型；构建合成与真实数据集，并实现最高 +2.7 dB PSNR 提升。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">ACM TOMM</span>
+          <h3 class="pub-title">EdiTor: Edge-guided Transformer for Ghost-free HDR Imaging</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, J. Huang, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            利用图像梯度作为光照不变线索来引导 Transformer 自注意力机制，使跨曝光对应关系具备鲁棒性且无鬼影，并在三个公开基准测试上取得了最先进的定量与感知
+            HDR 结果。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">CVPR 2026</span>
+          <h3 class="pub-title">RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion</h3>
+          <div class="pub-authors">P. Liu, J. Xia*, <strong>Y. Guan</strong>, Y. Li, Z. Lang, R. Xu, C. Chen, D. Song, F. Song, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            提出以 Raw 元数据为引导的双曝光极暗光 Raw 图像修复生成式扩散框架：Meta-Assistant Color Transfer 保证全局色彩一致性，Meta-Normed Cross
+            Attention 建立鲁棒的跨曝光对应，实现高保真细节恢复与色彩保持；在合成数据与新采集的 1K 真实双曝光数据集上均显著优于现有方法。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">ECCV 2024 Workshop</span>
+          <h3 class="pub-title">Diffusion-Promoted HDR Video Reconstruction</h3>
+          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, R. Gao, L. Wang, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            研究扩散先验在 HDR 视频重建中的应用，将含噪或运动模糊帧视为分布外样本进行针对性精修，LPIPS 最高提升 15%，并获得更好的时序一致性。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">IEEE TCI</span>
+          <h3 class="pub-title">Learning Continuous Degradation for Arbitrary-Scale Blind Super-Resolution</h3>
+          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, J. Li, M. Yao, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            将退化建模为连续潜在轨迹，使单一网络可处理任意放大倍率，并在未知模糊与噪声条件下恢复清晰细节。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">IEEE TCI</span>
+          <h3 class="pub-title">Learning Piece-wise Planar Representation for Guided Depth Super-Resolution</h3>
+          <div class="pub-authors">R. Xu, M. Yao, <strong>Y. Guan</strong>, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            学习分段平面表示以引导深度超分辨率，保持几何边界并抑制纹理复制伪影。
+          </p></details>
+        </div>
+      </div>
+
+      <div class="pub-card" data-category="optical">
+        <div class="pub-body">
+          <span class="pub-venue">IEEE TIP</span>
+          <h3 class="pub-title">Neural Degradation Representation Learning for All-In-One Image Restoration</h3>
+          <div class="pub-authors">M. Yao, R. Xu, <strong>Y. Guan</strong>, J. Huang, Z. Xiong</div>
+          <details class="abstract"><summary>摘要</summary><p class="pub-desc">
+            学习共享的退化感知先验，使单一模型即可适应多种噪声、模糊与压缩场景，实现一体化图像恢复，并具备优秀的定量与视觉质量。
+          </p></details>
+        </div>
+      </div>
+    </section>
 
     <!-- Education -->
-    <section class="section">
+    <section class="section" id="background">
       <h2 class="section-title">教育经历</h2>
       <div class="entry">
         <img class="entry-icon" src="images/icon/ustc.png" alt="USTC">
@@ -67,11 +276,11 @@
         <img class="entry-icon" src="images/icon/kling.webp" alt="Kling AI">
         <div class="entry-content">
           <div class="entry-header">
-            <span class="entry-org">快手科技（可灵 AI）</span>
+            <span class="entry-org">Kling AI</span>
             <span class="entry-date">2025.12 – 至今</span>
           </div>
           <div class="entry-role">研究型实习生</div>
-          <div class="entry-detail">测试时扩散偏好对齐（ICLR 在投）；长视频理解智能体（ECCV 2026 已接收）</div>
+          <div class="entry-detail">扩散模型偏好对齐（ICLR 2027 在投）；长视频理解智能体（ECCV 2026 已接收）</div>
         </div>
       </div>
       <div class="entry">
@@ -83,208 +292,6 @@
           </div>
           <div class="entry-role">研究型实习生</div>
           <div class="entry-detail">端侧高分辨率图像处理系统，已落地产品并获批专利一项</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section class="section">
-      <h2 class="section-title">论文发表</h2>
-
-      <div class="pub-group">偏好对齐</div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">预印本（在投）</span>
-          <div class="pub-title">Test-Time Preference Alignment with Diffusion Reward Registers</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, et al.</div>
-          <p class="pub-desc">
-            发现向 DiT 中插入 register tokens 可提取有效的潜在奖励，且在高噪声区域信号依然可靠；据此实现推理阶段的奖励梯度引导采样，零训练完成测试时偏好对齐。在
-            SD3-Medium 上显著超过 Flow-GRPO、DiffusionNFT 等训练类方法，且无 reward hacking、多样性无损。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-group">事实对齐</div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">ECCV 2026</span>
-          <div class="pub-title">Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding</div>
-          <div class="pub-authors">S. Chen, Y. Chen*, <strong>Y. Guan*</strong>, Z. Cheng, Z. Zhang, S. Qin, B. Xia, J. Li, W. Yang, F. Ma</div>
-          <p class="pub-desc">
-            提出面向长视频理解的证据驱动自纠错框架；动态视觉证据检索可打破幻觉的自我强化循环，并通过阶段解耦 GRPO 解决长轨迹的信用分配问题，在 VideoMME 和
-            LongVideoBench 上取得 SOTA 性能。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-group">物理对齐 &middot; 生成</div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">ACM TOG</span>
-          <div class="pub-title">Versatile HDR Video Generation</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, P. Liu, J. Xia, S. Sun, Y. Li, Z. Liang, R. Xu, C. Chen, D. Song, Z. Xiong</div>
-          <p class="pub-desc">
-            提出一种 HDR 视频生成范式，将内容生成与动态范围扩展解耦，通过共享早期生成轨迹实现严格时空对齐，利用 token 级缓存获得 3
-            倍加速，并在无需额外优化的情况下统一多种视频生成任务。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">ICCV 2025</span>
-          <div class="pub-title">HDR Image Generation via Gain Map Decomposed Diffusion</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, Y. Liao, M. Yao, L. Wang, Z. Xiong</div>
-          <p class="pub-desc">
-            提出基于 Gain Map 分解扩散的文本到 HDR 图像生成模型；兼容 ControlNet 与主流 Stable Diffusion 插件，并支持 4K SDR 到 HDR 的生成式转换。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2026</span>
-          <div class="pub-title">Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion</div>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
-          <p class="pub-desc">
-            提出结合潜在采样的球面扩散模型，以显式控制视角、视场角和分辨率；统一透视图、全景图和鱼眼图像合成，并提升纹理细节与几何一致性。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">预印本</span>
-          <div class="pub-title">Pano-OPSD: Scaling Panorama Generation via On-Policy Self-Distillation</div>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
-          <p class="pub-desc">
-            旨在利用大规模文本-图像数据扩展全景图生成能力。方法通过扩展 OPSD，以透视图像条件增强全景生成器并构建
-            Self-teacher，将大规模文本-图像数据中的丰富语义与复杂视觉纹理迁移至全景生成。四步生成质量已超过五十步生成质量，Scaling 实验正在进行中。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-group">物理对齐 &middot; 恢复</div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">CVPR 2026</span>
-          <div class="pub-title">FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, C. Chen, Y. Liao, D. Song, F. Song, Z. Xiong</div>
-          <p class="pub-desc">
-            提出基于彩色 Gain Map 的结构化逆色调映射框架，用于联合恢复动态范围与广色域；动态双边网格和可学习 3D LUT 分别反演局部与全局退化，在 4K 分辨率下达到
-            6.2 ms 推理速度，并带来 +1.4 dB PQ-PSNR 提升。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card highlight">
-        <div class="pub-body">
-          <span class="pub-venue">ACM MM 2023</span>
-          <div class="pub-title">Mutual-Guided Dynamic Network for Image Fusion</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, L. Wang, Z. Xiong</div>
-          <p class="pub-desc">
-            在统一的图像融合框架中结合动态卷积与互信息约束，在多焦点、多曝光、RGB-红外、RGB-深度以及 HDR 去鬼影等基准上取得 SOTA 结果。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2025</span>
-          <div class="pub-title">Learning Gain Map for Inverse Tone Mapping</div>
-          <div class="pub-authors">Y. Liao, <strong>Y. Guan</strong>, R. Xu, J. Li, S. Sun, Z. Xiong</div>
-          <p class="pub-desc">
-            提出首个直接学习 Gain Map 的逆色调映射模型；构建合成与真实数据集，并实现最高 +2.7 dB PSNR 提升。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">ACM TOMM</span>
-          <div class="pub-title">EdiTor: Edge-guided Transformer for Ghost-free HDR Imaging</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, J. Huang, Z. Xiong</div>
-          <p class="pub-desc">
-            利用图像梯度作为光照不变线索来引导 Transformer 自注意力机制，使跨曝光对应关系具备鲁棒性且无鬼影，并在三个公开基准测试上取得了最先进的定量与感知
-            HDR 结果。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-group">更多论文</div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">CVPR 2026</span>
-          <div class="pub-title">RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion</div>
-          <div class="pub-authors">P. Liu, J. Xia*, <strong>Y. Guan</strong>, Y. Li, Z. Lang, R. Xu, C. Chen, D. Song, F. Song, Z. Xiong</div>
-          <p class="pub-desc">
-            提出以 Raw 元数据为引导的双曝光极暗光 Raw 图像修复生成式扩散框架：Meta-Assistant Color Transfer 保证全局色彩一致性，Meta-Normed Cross
-            Attention 建立鲁棒的跨曝光对应，实现高保真细节恢复与色彩保持；在合成数据与新采集的 1K 真实双曝光数据集上均显著优于现有方法。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">ECCV 2024 Workshop</span>
-          <div class="pub-title">Diffusion-Promoted HDR Video Reconstruction</div>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, R. Gao, L. Wang, Z. Xiong</div>
-          <p class="pub-desc">
-            研究扩散先验在 HDR 视频重建中的应用，将含噪或运动模糊帧视为分布外样本进行针对性精修，LPIPS 最高提升 15%，并获得更好的时序一致性。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TCI</span>
-          <div class="pub-title">Learning Continuous Degradation for Arbitrary-Scale Blind Super-Resolution</div>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, J. Li, M. Yao, Z. Xiong</div>
-          <p class="pub-desc">
-            将退化建模为连续潜在轨迹，使单一网络可处理任意放大倍率，并在未知模糊与噪声条件下恢复清晰细节。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TCI</span>
-          <div class="pub-title">Learning Piece-wise Planar Representation for Guided Depth Super-Resolution</div>
-          <div class="pub-authors">R. Xu, M. Yao, <strong>Y. Guan</strong>, Z. Xiong</div>
-          <p class="pub-desc">
-            学习分段平面表示以引导深度超分辨率，保持几何边界并抑制纹理复制伪影。
-          </p>
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TIP</span>
-          <div class="pub-title">Neural Degradation Representation Learning for All-In-One Image Restoration</div>
-          <div class="pub-authors">M. Yao, R. Xu, <strong>Y. Guan</strong>, J. Huang, Z. Xiong</div>
-          <p class="pub-desc">
-            学习共享的退化感知先验，使单一模型即可适应多种噪声、模糊与压缩场景，实现一体化图像恢复，并具备优秀的定量与视觉质量。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Open Source -->
-    <section class="section">
-      <h2 class="section-title">开源项目</h2>
-      <div class="pub-card">
-        <img class="pub-thumb" src="images/icon/github-mark.png" alt="multi-agent-collab">
-        <div class="pub-body">
-          <div class="pub-title"><a href="https://github.com/Guanys-dar/multi-agent-collab">multi-agent-collab</a></div>
-          <p class="pub-desc">
-            一个面向 Claude Code、Codex 和 Gemini CLI 等 AI 编程智能体的文件式协作协议。该协议使用 Markdown
-            文件实现意图锁定、结构化交接和人工把关的交叉评审，无需额外基础设施。
-          </p>
         </div>
       </div>
     </section>
@@ -305,6 +312,7 @@
       </ul>
     </section>
 
+  </main><footer class="site-footer"><span>关源伸 · 中国科学技术大学</span><a href="#top">返回顶部 ↑</a></footer>
   </div>
 </body>
 

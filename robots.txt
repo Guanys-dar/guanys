@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guanys-dar.github.io/guanys/sitemap.xml

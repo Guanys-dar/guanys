@@ -1,361 +1,837 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <title>Yuanshen Guan</title>
-  <meta name="description" content="Yuanshen Guan, Ph.D. candidate at USTC. Research in generative model alignment, HDR imaging, and long video understanding.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuanshen Guan (关源伸) — USTC Ph.D. Candidate | Generative Alignment &amp; Vision</title>
+  <meta name="description" content="Yuanshen Guan (关源伸), Ph.D. candidate at USTC advised by Prof. Zhiwei Xiong. Research on generative model alignment, diffusion preference alignment, long video reasoning, HDR imaging, and low-light RAW restoration.">
+  <meta name="keywords" content="Yuanshen Guan, 关源伸, USTC, Zhiwei Xiong, Kling AI, Huawei Noah's Ark Lab, Generative Alignment, Diffusion Preference Alignment, Latent Reward Registers, Reflect-R1, CaT-Movie, OmniOPSD, HDR Image Generation, Gain Map, RAWVAR, RawMetaDiff">
+  <meta name="author" content="Yuanshen Guan">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#174f46">
+
+  <!-- Canonical & Bilingual Alternates -->
+  <link rel="canonical" href="https://guanys-dar.github.io/guanys/">
   <link rel="alternate" hreflang="en" href="https://guanys-dar.github.io/guanys/">
   <link rel="alternate" hreflang="zh-CN" href="https://guanys-dar.github.io/guanys/index_zh.html">
-  <script src="site.js" defer></script>
-  <meta name="author" content="Yuanshen Guan">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20260924-5">
+  <link rel="alternate" hreflang="x-default" href="https://guanys-dar.github.io/guanys/">
+
+  <!-- Search Engine Verification (paste your tokens from Google Search Console / Bing Webmaster Tools) -->
+  <!-- <meta name="google-site-verification" content="YOUR_GOOGLE_TOKEN"> -->
+  <!-- <meta name="msvalidate.01" content="YOUR_BING_TOKEN"> -->
+
+  <!-- Open Graph & Social Card -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Yuanshen Guan">
+  <meta property="og:title" content="Yuanshen Guan (关源伸) — Ph.D. Candidate, USTC">
+  <meta property="og:description" content="Research in generative model alignment: diffusion preference alignment, long video reasoning &amp; generation, HDR imaging, and low-light RAW restoration.">
+  <meta property="og:url" content="https://guanys-dar.github.io/guanys/">
+  <meta property="og:image" content="https://guanys-dar.github.io/guanys/images/me.JPG">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Yuanshen Guan (关源伸) — Ph.D. Candidate, USTC">
+  <meta name="twitter:description" content="Generative model alignment, diffusion preference alignment, long video reasoning, HDR imaging, and RAW restoration.">
+  <meta name="twitter:image" content="https://guanys-dar.github.io/guanys/images/me.JPG">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stylesheet.css?v=20261209-2">
+  <script src="analytics-config.js?v=20261208-1" defer></script>
+  <script src="site.js?v=20261208-1" defer></script>
+
+  <!-- Structured Data (JSON-LD) for Search Engines & Academic Knowledge Graphs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://guanys-dar.github.io/guanys/#webpage",
+        "url": "https://guanys-dar.github.io/guanys/",
+        "name": "Yuanshen Guan (关源伸) — Academic Homepage",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://guanys-dar.github.io/guanys/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://guanys-dar.github.io/guanys/#person",
+        "name": "Yuanshen Guan",
+        "alternateName": ["关源伸", "Y. Guan", "Guanys-dar"],
+        "url": "https://guanys-dar.github.io/guanys/",
+        "image": "https://guanys-dar.github.io/guanys/images/me.JPG",
+        "email": "mailto:guanys@mail.ustc.edu.cn",
+        "jobTitle": "Ph.D. Candidate",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Science and Technology of China",
+          "url": "https://en.ustc.edu.cn/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Northeastern University"
+        },
+        "knowsAbout": [
+          "Generative Model Alignment",
+          "Diffusion Preference Alignment",
+          "Long Video Understanding",
+          "Multi-Shot Video Generation",
+          "High Dynamic Range Imaging",
+          "Low-Light RAW Restoration",
+          "Affective Computing"
+        ],
+        "sameAs": [
+          "https://github.com/Guanys-dar"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Latent Reward Registers for Diffusion Preference Alignment",
+        "author": ["Yuanshen Guan", "Zipeng Feng", "Chengru Song", "Zhiwei Xiong", "Peiqin Sun"],
+        "url": "https://arxiv.org/abs/2608.03929",
+        "sameAs": "https://openreview.net/forum?id=mcW0WyMKWW"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding",
+        "author": ["S. Chen", "Y. Chen", "Yuanshen Guan", "Z. Cheng", "Z. Zhang", "S. Qin", "B. Xia", "J. Li", "W. Yang", "F. Ma"],
+        "isPartOf": "ECCV 2026",
+        "url": "https://arxiv.org/abs/2606.27922"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "HDR Image Generation via Gain Map Decomposed Diffusion",
+        "author": ["Yuanshen Guan", "Ruikang Xu", "Yinuo Liao", "Mingde Yao", "Lizhi Wang", "Zhiwei Xiong"],
+        "isPartOf": "ICCV 2025",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation",
+        "author": ["Jinpeng Lu", "Haoyuan Shi", "Yuanshen Guan", "Jiyuan Xia", "Bin Wu", "Yinda Chen", "Zhiwei Xiong"],
+        "url": "https://arxiv.org/abs/2611.25620"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing",
+        "author": ["Z. Cheng", "S. Chen", "B. Yang", "Yuanshen Guan", "J. Chen", "Hongboxu", "Z. Lian", "X. Peng", "F. Ma", "L. Cui"],
+        "url": "https://arxiv.org/abs/2606.15920"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "RAWVAR: Visual Autoregressive Modeling for Color-Faithful Low-Light RAW Image Restoration",
+        "author": ["Jiyuan Xia", "Panjun Liu", "Yuanshen Guan", "Yong Li", "Yinglong Li", "Zhiqiang Lang", "Ruikang Xu", "Chang Chen", "Xiongchao Chen", "Zhengjun Zha", "Zhiwei Xiong"],
+        "isPartOf": "ACM SIGGRAPH Asia (TOG) 2026",
+        "url": "https://sa2026.conference-schedule.org/?post_type=page&p=15&id=papers_1917&sess=sess141"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion",
+        "author": ["Panjun Liu", "Jiyuan Xia", "Yuanshen Guan", "Yong Li", "Zhiqiang Lang", "Ruikang Xu", "Chang Chen", "Dehua Song", "Fenglong Song", "Zhiwei Xiong"],
+        "isPartOf": "CVPR 2026 (Highlight)",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual-Exposure_RAW_with_Meta-Guided_Diffusion_CVPR_2026_paper.html"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-header"><nav class="site-nav" aria-label="Main navigation"><a class="wordmark" href="#top">YG<span> / Yuanshen Guan</span></a><div class="nav-links"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#background">Background</a></div></nav></div>
-  <div class="container">
 
+  <div class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top">YG<span> / Yuanshen Guan</span></a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+        <a href="index_zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="container">
     <!-- Hero -->
     <header class="hero" id="about">
-      <img class="hero-photo" width="240" height="280" src="images/me.JPG" alt="Yuanshen Guan">
+      <img class="hero-photo" width="224" height="268" src="images/me.JPG" alt="Portrait of Yuanshen Guan">
       <div class="hero-info">
         <p class="eyebrow">Ph.D. candidate · USTC</p>
         <h1 class="hero-name">Yuanshen Guan</h1>
         <p class="hero-bio">
-          I am a Ph.D. candidate in Information and Communication Engineering at the <a class="org-link" href="https://en.ustc.edu.cn/">University of Science and Technology of China&nbsp;<img class="org-inline-icon" src="images/icon/ustc.png" width="18" height="18" alt=""></a>, advised by <a class="org-link" href="http://staff.ustc.edu.cn/~zwxiong/">Prof. Zhiwei Xiong</a>. I have interned at <a class="org-link" href="https://kling.ai/">Kling AI&nbsp;<img class="org-inline-icon" src="images/icon/kling.webp" width="18" height="18" alt=""></a> and <a class="org-link" href="https://noahlab.com.hk/">Huawei Noah's Ark Lab&nbsp;<img class="org-inline-icon" src="images/icon/huawei.jpeg" width="18" height="18" alt=""></a>.
+          I am a Ph.D. candidate in Information and Communication Engineering at the <a class="org-link" href="https://en.ustc.edu.cn/">University of Science and Technology of <span class="nowrap">China&nbsp;<img class="org-inline-icon" src="images/icon/ustc.png" width="17" height="17" alt=""></span></a>, advised by <a class="org-link" href="http://staff.ustc.edu.cn/~zwxiong/">Prof. Zhiwei Xiong</a>. I have interned at <a class="org-link nowrap" href="https://kling.ai/">Kling AI&nbsp;<img class="org-inline-icon" src="images/icon/kling.webp" width="17" height="17" alt=""></a> and <a class="org-link" href="https://noahlab.com.hk/">Huawei Noah's Ark <span class="nowrap">Lab&nbsp;<img class="org-inline-icon" src="images/icon/huawei.jpeg" width="17" height="17" alt=""></span></a>.
         </p>
         <p class="hero-bio">
-          My research focuses on generative model alignment, including alignment with physical signals
-          (dynamic range, infinite field of view), alignment with human preference (latent reward modeling and on-policy distillation),
-          and alignment with factual reasoning (agentic long video understanding and affective computing).
+          My research focuses on <strong>generative model alignment</strong>—spanning human preference alignment (latent reward modeling and on-policy distillation), factual reasoning &amp; long-horizon video (agentic video understanding, multi-shot planning, and affective computing), and physical/optical signals (HDR imaging, low-light RAW restoration, and infinite-FOV generation).
         </p>
         <div class="contact-invite">
-          <p>💬 Feel free to <a href="mailto:guanys@mail.ustc.edu.cn">drop me an email</a> for:</p>
+          <p><span class="contact-badge">✉️ Open to connect</span><span>Feel free to <a href="mailto:guanys@mail.ustc.edu.cn">drop me an email</a> for:</span></p>
           <ul>
-            <li>Collaboration opportunities</li>
-            <li>Questions about my research or code</li>
-            <li>Interesting ideas—or just a friendly chat</li>
+            <li><span aria-hidden="true">🤝</span><span>Collaboration opportunities</span></li>
+            <li><span aria-hidden="true">💡</span><span>Questions about my research or code</span></li>
+            <li><span aria-hidden="true">☕</span><span>Interesting ideas—or just a friendly chat</span></li>
           </ul>
         </div>
         <div class="hero-links">
           <a href="mailto:guanys@mail.ustc.edu.cn">Email</a>
-
-          <a href="https://github.com/Guanys-dar">GitHub</a>
-          <a href="index_zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+          <a href="https://github.com/Guanys-dar" target="_blank" rel="noopener">GitHub</a>
+          <a href="resume_ysguan.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="index_zh.html" lang="zh-CN" hreflang="zh-CN">中文主页</a>
         </div>
       </div>
     </header>
-<main id="main"><section class="research-section" id="research" aria-labelledby="research-title"><div class="section-heading"><p class="eyebrow">Research focus</p><h2 id="research-title">Generative Alignment</h2></div><div class="research-grid"><a class="research-item" href="#publications" data-topic="preference"><span class="research-number">01 /</span><h3>Human preference <span aria-hidden="true">↗</span></h3><p>Latent reward modeling and diffusion preference alignment.</p></a><a class="research-item" href="#publications" data-topic="reasoning"><span class="research-number">02 /</span><h3>Reasoning <span aria-hidden="true">↗</span></h3><p>Long video understanding, evidence-driven agents, and affective computing.</p></a><a class="research-item" href="#publications" data-topic="physic"><span class="research-number">03 /</span><h3>Physical signals <span aria-hidden="true">↗</span></h3><p>High dynamic range imaging and infinite-field-of-view generation.</p></a></div></section>
 
-    <!-- Publications -->
-    <section class="section" id="publications">
-      <h2 class="section-title">Publications</h2>
-<div class="publication-tools" hidden><div class="filter-buttons" role="group" aria-label="Filter by research area"><button type="button" data-filter="all" aria-pressed="true">All work</button><button type="button" data-filter="preference" aria-pressed="false">Preference</button><button type="button" data-filter="reasoning" aria-pressed="false">Reasoning</button><button type="button" data-filter="physic" aria-pressed="false">Physic</button><button type="button" data-filter="optical" aria-pressed="false">Optical</button></div><label class="search-label">Search publications<input type="search" id="publication-search" placeholder="Title, author, or venue…"></label><p class="result-count" role="status" aria-live="polite"></p></div><p class="empty-state" hidden>No matching publications. Try another search or research area.</p>
-
-      <div class="pub-group" data-category="preference">Preference</div>
-
-      <div class="pub-card highlight" data-category="preference">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2027 Submission</span>
-          <h3 class="pub-title"><a href="https://openreview.net/forum?id=mcW0WyMKWW">Latent Reward Registers for Diffusion Preference Alignment</a></h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, Z. Feng, C. Song, Z. Xiong, P. Sun</div>
-          <p class="pub-note">DiT pre-training enables latent rewards and denoising credit assignment.</p>
-          <p class="pub-desc"><a href="https://openreview.net/pdf?id=mcW0WyMKWW">PDF</a> · <a href="https://github.com/Guanys-dar/latent-reward-register">Code &amp; weights (forthcoming)</a></p>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            Aligning diffusion models with human preferences usually relies on a sparse terminal reward evaluated on the final generated samples, which creates a severe temporal credit-assignment problem across the denoising process. We propose Latent Reward Registers, a mechanism that estimates terminal preference directly from intermediate noisy latents. Learnable, position-free register tokens are appended as an auxiliary read path to a frozen Diffusion Transformer (DiT), extracting preference signals without altering the generator's hidden states or velocity field. The resulting dense, differentiable reward field spans the full denoising trajectory and supports two alignment strategies. For training, Reward-Gradient On-Policy Distillation (RG-OPD) converts this dense reward field into per-step targets at states visited by the current generator, replacing rollout-intensive policy gradients with direct on-policy distillation. For inference, Reward-Guided Sampling (RGS) steers trajectories with magnitude-matched reward-gradient corrections and no parameter updates. Empirically, at high noise levels (t=0.8) the registers reach the highest pairwise accuracy among the evaluated latent reward models. RG-OPD outperforms online reinforcement learning baselines while reducing GPU hours by up to 33×. RGS achieves significant reward improvement with a favorable reward-quality balance against training-free baselines.
-          </p></details>
+    <main id="main">
+      <!-- Research Focus -->
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="eyebrow">Research focus</p>
+          <h2 id="research-title">Generative Alignment</h2>
         </div>
-      </div>
-
-      <div class="pub-group" data-category="reasoning">Reasoning</div>
-
-      <div class="pub-card highlight" data-category="reasoning">
-        <div class="pub-body">
-          <span class="pub-venue">ECCV 2026</span>
-          <h3 class="pub-title">Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding</h3>
-          <div class="pub-authors">S. Chen, Y. Chen*, <strong>Y. Guan*</strong>, Z. Cheng, Z. Zhang, S. Qin, B. Xia, J. Li, W. Yang, F. Ma</div>
-          <p class="pub-note">Evidence-grounded self-correction with stage-decoupled RL.</p>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We propose Reflect-R1, the first evidence-driven self-correction framework for long video
-            understanding that breaks the hallucination loop through dynamic visual evidence retrieval
-            across a three-stage pipeline of intuition, verification, and arbitration. A stage-decoupled
-            reinforcement learning algorithm (SD-GRPO) independently computes advantage functions across
-            reasoning stages to resolve policy coupling. Experiments on VideoMME and LongVideoBench
-            demonstrate state-of-the-art performance with significantly improved genuine rectification rates.
-          </p></details>
+        <div class="research-grid">
+          <a class="research-item" href="#publications" data-topic="preference">
+            <span class="research-number">01 /</span>
+            <h3>Human preference <span aria-hidden="true">↗</span></h3>
+            <p>Latent reward modeling and on-policy diffusion preference alignment.</p>
+          </a>
+          <a class="research-item" href="#publications" data-topic="reasoning">
+            <span class="research-number">02 /</span>
+            <h3>Reasoning &amp; video <span aria-hidden="true">↗</span></h3>
+            <p>Evidence-driven long video agents, multi-shot video planning, and affective computing.</p>
+          </a>
+          <a class="research-item" href="#publications" data-topic="physics">
+            <span class="research-number">03 /</span>
+            <h3>Physical &amp; optical <span aria-hidden="true">↗</span></h3>
+            <p>HDR imaging, low-light RAW restoration, and infinite-field-of-view generation.</p>
+          </a>
         </div>
-      </div>
+      </section>
 
-      <div class="pub-card" data-category="reasoning">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2027 Submission</span>
-          <h3 class="pub-title"><a href="https://openreview.net/forum?id=QiA1kAVyWR">OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing</a></h3>
-          <div class="pub-authors">Z. Cheng, S. Chen, B. Yang, <strong>Y. Guan</strong>, J. Chen, Hongboxu, Z. Lian, X. Peng, F. Ma, L. Cui</div>
-          <p class="pub-note">Rationale-privileged supervision on student-generated trajectories.</p>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            Reinforcement learning (RL) for multimodal large language models (MLLMs) on complex reasoning tasks often relies on final-answer correctness, yielding only sequence-level outcome rewards. In human-centered tasks involving states, emotions, intentions, and behaviors, ground-truth labels identify the target outcome but not which heterogeneous multimodal evidence supports it, creating sparse supervision for assigning credit across the reasoning trajectory. Multimodal chain-of-thought (CoT) rationales could provide the missing process-level supervision, but expert annotation is difficult to scale because relevant cues are distributed across modalities and human factors are often subjective. Label-only supervised fine-tuning may therefore encourage shortcut learning, whereas directly imitating synthetic CoTs can propagate their errors and expose the student to trajectories outside its own rollout distribution. To address these limitations, we propose OmniOPSD, a Rationale-Privileged On-Policy Self-Distillation framework that uses frontier-model-generated, evidence-aware rationales as teacher-only privileged context rather than student imitation targets. The student generates rollouts from the original multimodal input, while a rationale-privileged local teacher evaluates the same student-generated trajectory token by token and provides dense distributional supervision. OmniOPSD thereby complements sparse outcome rewards while preserving the student's on-policy trajectory distribution and avoiding direct imitation of frontier-model completions. Experiments show that OmniOPSD sets a new state of the art on MER-UniBench and, on MME-Emotion, achieves the highest recognition score and a CoT score approaching that of frontier models, highlighting the value of rationale-privileged on-policy supervision for understanding and reasoning in affective computing.
-          </p></details>
+      <!-- Publications -->
+      <section class="section" id="publications">
+        <div class="pub-section-header">
+          <div>
+            <h2 class="section-title">Publications</h2>
+            <p class="pub-subtitle">7 selected works highlighted below · switch to view the full 18-paper archive</p>
+          </div>
+          <div class="view-toggle" role="group" aria-label="Publication display mode">
+            <button type="button" data-view="selected" aria-pressed="true">Selected (7)</button>
+            <button type="button" data-view="all" aria-pressed="false">All Papers (18)</button>
+          </div>
         </div>
-      </div>
 
-      <div class="pub-group" data-category="physic">Physic</div>
-
-      <div class="pub-card highlight" data-category="physic">
-        <div class="pub-body">
-          <span class="pub-venue">ACM TOG</span>
-          <h3 class="pub-title">Versatile HDR Video Generation</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, P. Liu, J. Xia, S. Sun, Y. Li, Z. Liang, R. Xu, C. Chen, D. Song, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We present an HDR video generation paradigm that decouples content generation from dynamic
-            range expansion. Sharing early generation trajectories enforces strict spatio-temporal
-            alignment, token-level caching delivers a 3&times; speedup, and multiple video generation
-            tasks are unified without any additional optimization.
-          </p></details>
+        <div class="publication-tools" hidden>
+          <div class="pub-controls-row">
+            <div class="filter-buttons" role="group" aria-label="Filter publications">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="first" aria-pressed="false">1st / Co-1st</button>
+              <button type="button" data-filter="preference" aria-pressed="false">Preference</button>
+              <button type="button" data-filter="reasoning" aria-pressed="false">Reasoning &amp; Video</button>
+              <button type="button" data-filter="physics" aria-pressed="false">Physics</button>
+              <button type="button" data-filter="optical" aria-pressed="false">Optical</button>
+            </div>
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="publication-search" aria-label="Search publications" placeholder="Search title, venue, year, topic…">
+              <button type="button" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+            </div>
+          </div>
+          <div class="pub-status-row">
+            <p class="result-count" role="status" aria-live="polite"></p>
+            <span class="pub-shortcut-hint">Press <kbd>/</kbd> to search across all 18 papers</span>
+          </div>
         </div>
-      </div>
 
-      <div class="pub-card highlight" data-category="physic">
-        <div class="pub-body">
-          <span class="pub-venue">ICCV 2025</span>
-          <h3 class="pub-title">HDR Image Generation via Gain Map Decomposed Diffusion</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, Y. Liao, M. Yao, L. Wang, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We introduce a gain-map decomposed diffusion pipeline that delivers the first text-to-HDR image
-            generator, stays compatible with ControlNet and mainstream Stable Diffusion extensions, and
-            scales SDR-to-HDR synthesis to native 4K resolution.
-          </p></details>
+        <p class="empty-state" hidden>No matching publications found. Try fewer keywords or reset the filter.</p>
+
+        <div class="pub-list is-selected">
+          <!-- ==================== PREFERENCE ==================== -->
+          <div class="pub-group" data-category="preference">Preference Alignment</div>
+
+          <article class="pub-card" data-selected="true" data-rank="1" data-first="true" data-category="preference" data-year="2027" data-tags="iclr 2027 diffusion reward alignment dit rg-opd rgs kling preference">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for Latent Reward Registers">
+              <img src="images/thumbnails/lrr-figure.png" alt="Overview of Latent Reward Registers mechanism on a frozen DiT" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ICLR 2027 Sub.</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ICLR 2027 Submission</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://openreview.net/forum?id=mcW0WyMKWW" target="_blank" rel="noopener">Latent Reward Registers for Diffusion Preference Alignment</a></h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, Z. Feng, C. Song, Z. Xiong, P. Sun</div>
+              <p class="pub-tldr">Learnable register tokens read dense, differentiable preference rewards directly from noisy DiT latents—cutting alignment compute by up to 33&times; via RG-OPD and enabling training-free guided sampling.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://arxiv.org/abs/2608.03929" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://openreview.net/forum?id=mcW0WyMKWW" target="_blank" rel="noopener">OpenReview</a>
+                <a class="pub-link" href="https://openreview.net/pdf?id=mcW0WyMKWW" target="_blank" rel="noopener">PDF</a>
+                <a class="pub-link" href="https://github.com/Guanys-dar/latent-reward-register" target="_blank" rel="noopener">Code (forthcoming)</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/lrr-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  Aligning diffusion models with human preferences usually relies on a sparse terminal reward evaluated on the final generated samples, which creates a severe temporal credit-assignment problem across the denoising process. We propose Latent Reward Registers, a mechanism that estimates terminal preference directly from intermediate noisy latents. Learnable, position-free register tokens are appended as an auxiliary read path to a frozen Diffusion Transformer (DiT), extracting preference signals without altering the generator's hidden states or velocity field. The resulting dense, differentiable reward field spans the full denoising trajectory and supports two alignment strategies. For training, Reward-Gradient On-Policy Distillation (RG-OPD) converts this dense reward field into per-step targets at states visited by the current generator, replacing rollout-intensive policy gradients with direct on-policy distillation. For inference, Reward-Guided Sampling (RGS) steers trajectories with magnitude-matched reward-gradient corrections and no parameter updates. Empirically, at high noise levels (t=0.8) the registers reach the highest pairwise accuracy among the evaluated latent reward models. RG-OPD outperforms online reinforcement learning baselines while reducing GPU hours by up to 33&times;. RGS achieves significant reward improvement with a favorable reward-quality balance against training-free baselines.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <!-- ==================== REASONING & VIDEO ==================== -->
+          <div class="pub-group" data-category="reasoning">Reasoning &amp; Long Video</div>
+
+          <article class="pub-card" data-selected="true" data-rank="2" data-first="true" data-category="reasoning" data-year="2026" data-tags="eccv 2026 long video understanding reflection agent rl grpo sd-grpo kling">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for Reflect-R1">
+              <img src="images/thumbnails/reflect-r1-figure.png" alt="Reflect-R1 evidence-driven reflection pipeline for long video understanding" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ECCV 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ECCV 2026</span>
+                <span class="pub-badge pub-badge--role">Co-1st Author</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.27922" target="_blank" rel="noopener">Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding</a></h3>
+              <div class="pub-authors">S. Chen, Y. Chen*, <strong>Y. Guan*</strong>, Z. Cheng, Z. Zhang, S. Qin, B. Xia, J. Li, W. Yang, F. Ma</div>
+              <p class="pub-tldr">Breaks long-video hallucination loops through dynamic visual evidence retrieval (intuition &rarr; verification &rarr; arbitration) and stage-decoupled RL (SD-GRPO), setting SOTA on VideoMME and LongVideoBench.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://arxiv.org/abs/2606.27922" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/ShuimuChen-hyq/Reflect-R1" target="_blank" rel="noopener">Code</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/reflect-r1-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We propose Reflect-R1, the first evidence-driven self-correction framework for long video understanding that breaks the hallucination loop through dynamic visual evidence retrieval across a three-stage pipeline of intuition, verification, and arbitration. A stage-decoupled reinforcement learning algorithm (SD-GRPO) independently computes advantage functions across reasoning stages to resolve policy coupling. Experiments on VideoMME and LongVideoBench demonstrate state-of-the-art performance with significantly improved genuine rectification rates.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="true" data-rank="6" data-first="false" data-category="reasoning" data-year="2027" data-tags="iclr 2027 affective computing emotion opsd distillation multimodal mllm cot">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for OmniOPSD">
+              <img src="images/thumbnails/omniopsd-figure.png" alt="Overview of OmniOPSD rationale-privileged on-policy self-distillation framework" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ICLR 2027 Sub.</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ICLR 2027 Submission</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://openreview.net/forum?id=QiA1kAVyWR" target="_blank" rel="noopener">OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing</a></h3>
+              <div class="pub-authors">Z. Cheng, S. Chen, B. Yang, <strong>Y. Guan</strong>, J. Chen, Hongboxu, Z. Lian, X. Peng, F. Ma, L. Cui</div>
+              <p class="pub-tldr">Feeds frontier-model rationales as teacher-only privileged context to deliver dense token-level supervision on student rollouts—setting SOTA on MER-UniBench and MME-Emotion.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://openreview.net/forum?id=QiA1kAVyWR" target="_blank" rel="noopener">OpenReview</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2606.15920" target="_blank" rel="noopener">arXiv</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/omniopsd-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  Reinforcement learning (RL) for multimodal large language models (MLLMs) on complex reasoning tasks often relies on final-answer correctness, yielding only sequence-level outcome rewards. We propose OmniOPSD, a Rationale-Privileged On-Policy Self-Distillation framework that uses frontier-model-generated, evidence-aware rationales as teacher-only privileged context rather than student imitation targets. The student generates rollouts from the original multimodal input, while a rationale-privileged local teacher evaluates the same student-generated trajectory token by token and provides dense distributional supervision. Experiments show that OmniOPSD sets a new state of the art on MER-UniBench and achieves the highest recognition score and frontier-approaching CoT quality on MME-Emotion.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="true" data-rank="7" data-first="false" data-category="reasoning" data-year="2026" data-tags="arxiv 2026 video generation multi-shot planning rendering cat-movie cat-mbench story">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for CaT-Movie">
+              <img src="images/thumbnails/cat-movie-figure.png" alt="Overview of CaT-Movie global story planner and reference-routed local window renderer" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">arXiv 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">arXiv 2026</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation</a></h3>
+              <div class="pub-authors">J. Lu, H. Shi, <strong>Y. Guan</strong>, J. Xia, B. Wu, Y. Chen, Z. Xiong</div>
+              <p class="pub-tldr">Pairs an LLM-backed global story planner with a reference-routed local window renderer to keep character identity and narrative coherence across long multi-shot videos, accompanied by CaT-MBench (350K+ shots).</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">Project Page</a>
+                <a class="pub-link" href="https://github.com/JinPLu/CaT-Movie" target="_blank" rel="noopener">Code</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/cat-movie-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  Generating long multi-shot videos with persistent character identities and coherent narratives remains challenging when stitching isolated short clips. CaT-Movie decouples the task into a training-free Global Story Planner—pairing LLM expansion with deterministic storyboard state tracking—and a Local Window Renderer using reference-routed sparse self-attention and shot-wise isolated cross-attention. Alongside the system, we introduce CaT-MBench built on over 350K annotated film shots to benchmark long-horizon consistency, cut execution, and character persistence.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <!-- ==================== PHYSICAL SIGNALS ==================== -->
+          <div class="pub-group" data-category="physics">Physical Signals &amp; Generative Imaging</div>
+
+          <article class="pub-card" data-selected="true" data-rank="3" data-first="true" data-category="physics" data-year="2025" data-tags="iccv 2025 hdr image generation gain map diffusion text-to-hdr controlnet 4k">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for HDR Image Generation via Gain Map Decomposed Diffusion">
+              <img src="images/thumbnails/iccv25_gmdiff.png" alt="Generated HDR cat portrait, Gain Map, Yxy color space, and gamut coverage from GM-Diffusion" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ICCV 2025</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ICCV 2025</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.html" target="_blank" rel="noopener">HDR Image Generation via Gain Map Decomposed Diffusion</a></h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, Y. Liao, M. Yao, L. Wang, Z. Xiong</div>
+              <p class="pub-tldr">Decomposes HDR into SDR + Gain Map to build the first text-to-HDR diffusion generator—natively compatible with ControlNet and Stable Diffusion plugins and scalable to 4K SDR-to-HDR synthesis.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://openaccess.thecvf.com/content/ICCV2025/html/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.html" target="_blank" rel="noopener">Paper (CVF)</a>
+                <a class="pub-link" href="https://github.com/Guanys-dar/GM-Diffusion" target="_blank" rel="noopener">Code</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/iccv25_gmdiff.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We introduce a gain-map decomposed diffusion pipeline that delivers the first text-to-HDR image generator, stays compatible with ControlNet and mainstream Stable Diffusion extensions, and scales SDR-to-HDR synthesis to native 4K resolution.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="true" data-category="physics" data-year="2026" data-tags="acm tog hdr video generation caching dynamic range">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ACM TOG</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ACM TOG</span>
+                <span class="pub-badge pub-badge--role">Co-1st Author</span>
+              </div>
+              <h3 class="pub-title">Versatile HDR Video Generation</h3>
+              <div class="pub-authors">P. Liu*, <strong>Y. Guan*</strong>, J. Xia, S. Sun, Y. Li, Z. Liang, R. Xu, C. Chen, D. Song, Z. Xiong</div>
+              <p class="pub-tldr">Decouples video content generation from dynamic range expansion with shared early trajectories and token-level caching for a 3&times; speedup across unified HDR video tasks.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/ijcv_hdrvideo.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We present an HDR video generation paradigm that decouples content generation from dynamic range expansion. Sharing early generation trajectories enforces strict spatio-temporal alignment, token-level caching delivers a 3&times; speedup, and multiple video generation tasks are unified without any additional optimization.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="physics" data-year="2026" data-tags="iclr 2026 panorama spherical neural field diffusion fisheye fov asig">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ICLR 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ICLR 2026</span>
+              </div>
+              <h3 class="pub-title"><a href="https://github.com/xjyjjy/ASIG" target="_blank" rel="noopener">Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion</a></h3>
+              <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
+              <p class="pub-tldr">Runs latent diffusion over spherical neural fields for explicit control of viewpoint, FOV, and resolution across perspective, panoramic, and fisheye imagery.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://github.com/xjyjjy/ASIG" target="_blank" rel="noopener">Code</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/ICLR26-diff-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We perform diffusion over spherical neural fields with latent sampling, enabling explicit control over viewpoint, field of view, and output resolution to generate perspective, panoramic, and fisheye imagery with sharply improved texture detail and geometric consistency.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="physics" data-year="2026" data-tags="preprint panorama opsd self-distillation scaling">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">Preprint</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">Preprint</span>
+              </div>
+              <h3 class="pub-title">Pano-OPSD: Scaling Panorama Generation via On-Policy Self-Distillation</h3>
+              <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
+              <p class="pub-tldr">Extends on-policy self-distillation to transfer web-scale perspective semantics into panorama generation—4-step sampling already beats 50-step baselines.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/iclr26_pano.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We scale panorama generation with large-scale text-image data by extending on-policy self-distillation: a perspective-image-conditioned panorama generator serves as its own teacher, transferring rich semantics and complex visual textures from web-scale text-image data to panorama generation. Four-step generation already surpasses fifty-step quality, with scaling experiments ongoing.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <!-- ==================== OPTICAL & RESTORATION ==================== -->
+          <div class="pub-group" data-category="optical">Optical Imaging &amp; Low-Level Restoration</div>
+
+          <article class="pub-card" data-selected="true" data-rank="4" data-first="false" data-category="optical" data-year="2026" data-tags="acm siggraph asia tog 2026 rawvar var visual autoregressive low-light raw restoration color">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for RAWVAR">
+              <img src="images/thumbnails/rawvar-figure.jpg" alt="RAWVAR visual comparison on low-light noisy RAW restoration and color distribution" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ACM SIGGRAPH Asia (TOG) 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ACM SIGGRAPH Asia (TOG) 2026</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title">RAWVAR: Visual Autoregressive Modeling for Color-Faithful Low-Light RAW Image Restoration</h3>
+              <div class="pub-authors">J. Xia, P. Liu, <strong>Y. Guan</strong>, Y. Li, Y. Li, Z. Lang, R. Xu, C. Chen, X. Chen, Z. Zha, Z. Xiong</div>
+              <p class="pub-tldr">Adapts Visual Autoregressive (VAR) modeling to low-light RAW restoration via a Cross-Domain Codebook, Position-aware Token Alignment, and Global Color Refinement for seam-free high-res tiled inference.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://sa2026.conference-schedule.org/?post_type=page&amp;p=15&amp;id=papers_1917&amp;sess=sess141" target="_blank" rel="noopener">SIGGRAPH Asia '26</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/rawvar-figure.jpg">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  Applying Visual Autoregressive (VAR) modeling directly to low-light RAW sensor data suffers from RGB-pretrained tokenizer mismatch and cross-tile color discrepancies magnified by downstream ISP pipelines. RAWVAR introduces a Cross-Domain Codebook (CDC) that pairs a frozen RGB prior with a trainable RAW-domain codebook, Position-aware Token Alignment (PTA) during coarse-to-fine prediction, and Global Color Refinement (GCR) to achieve sharp, color-faithful high-resolution RAW restoration.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="true" data-rank="5" data-first="false" data-category="optical" data-year="2026" data-tags="cvpr 2026 highlight rawmetadiff extreme darkness dual-exposure raw diffusion deraw huawei">
+            <button type="button" class="pub-media pub-media--contain" aria-label="Enlarge figure for RawMetaDiff">
+              <img src="images/thumbnails/raw-meta-diff-figure.png" alt="Visual comparison of RawMetaDiff against RDDM and LSFNet on extreme low-light RAW restoration" loading="lazy" decoding="async">
+              <span class="pub-media-zoom">Enlarge</span>
+            </button>
+            <div class="pub-compact-venue">
+              <span class="pub-venue">CVPR 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">CVPR 2026</span>
+                <span class="pub-badge pub-badge--highlight">Highlight</span>
+                <span class="pub-badge pub-badge--selected">Selected</span>
+              </div>
+              <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual-Exposure_RAW_with_Meta-Guided_Diffusion_CVPR_2026_paper.html" target="_blank" rel="noopener">RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion</a></h3>
+              <div class="pub-authors">P. Liu, J. Xia*, <strong>Y. Guan</strong>, Y. Li, Z. Lang, R. Xu, C. Chen, D. Song, F. Song, Z. Xiong</div>
+              <p class="pub-tldr">Metadata-guided latent diffusion for extreme low-light dual-exposure RAW restoration via Meta-Assistant Color Transfer and Meta-Normed Cross Attention, benchmarked on 1K real-world DERaw pairs.</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual-Exposure_RAW_with_Meta-Guided_Diffusion_CVPR_2026_paper.html" target="_blank" rel="noopener">Paper (CVF)</a>
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/raw-meta-diff-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We propose RawMetaDiff, a generative diffusion framework for extreme low-light RAW image restoration from dual-exposure inputs guided by RAW metadata. Two complementary mechanisms—Meta-Assistant Color Transfer for global color consistency and Meta-Normed Cross Attention for robust cross-exposure correspondence—enable high-fidelity detail recovery and color preservation. Extensive experiments on both synthetic and a newly collected 1K real-world dual-exposure dataset (DERaw) demonstrate significant improvements over existing methods.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="true" data-category="optical" data-year="2026" data-tags="cvpr 2026 fastgamer gain map inverse tone mapping itm 4k lut bilateral grid huawei">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">CVPR 2026</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">CVPR 2026</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+              </div>
+              <h3 class="pub-title">FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping</h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, C. Chen, Y. Liao, D. Song, F. Song, Z. Xiong</div>
+              <p class="pub-tldr">Network-free high-res bilateral grids and 3D LUTs reconstruct color gain maps at 4K in 6.2 ms (+1.4 dB PQ-PSNR, 70% faster).</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/Fastgamer-figure.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We introduce FastGaMer, a structured inverse tone mapping framework that reconstructs per-channel color gain maps to jointly restore compressed dynamic range and wide color gamut from locally tone-mapped SDR inputs. Local and global degradations are inverted separately via dynamic bilateral grids and learnable 3D LUTs, with all high-resolution operations being network-free. FastGaMer outperforms prior lightweight ITM methods by +1.4 dB PQ-PSNR while reducing runtime by 70%, processing 4K images in only 6.2 ms.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="optical" data-year="2025" data-tags="iclr 2025 gain map inverse tone mapping itm gmnet hdr">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ICLR 2025</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ICLR 2025</span>
+              </div>
+              <h3 class="pub-title">Learning Gain Map for Inverse Tone Mapping</h3>
+              <div class="pub-authors">Y. Liao, <strong>Y. Guan</strong>, R. Xu, J. Li, S. Sun, Z. Xiong</div>
+              <p class="pub-tldr">Introduces gain-map learning for inverse tone mapping with synthetic and real mobile benchmarks (up to +2.7 dB PSNR).</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/iclr25_gmnet.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We present the first inverse tone mapping model that directly learns gain maps, together with synthetic and real benchmark datasets, demonstrating gains of up to 2.7 dB PSNR over previous inverse tone mapping networks.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="true" data-category="optical" data-year="2024" data-tags="acm tomm editor transformer hdr ghost-free">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ACM TOMM</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ACM TOMM</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+              </div>
+              <h3 class="pub-title">EdiTor: Edge-guided Transformer for Ghost-free HDR Imaging</h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, J. Huang, Z. Xiong</div>
+              <p class="pub-tldr">Uses illumination-invariant image gradients to guide transformer attention for robust ghost-free multi-exposure HDR fusion.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/tomm_editor.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We use image gradients as illumination-invariant cues to guide transformer self-attention, making cross-exposure correspondence robust and ghost-free, and deliver state-of-the-art quantitative and perceptual HDR results on three public benchmarks.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="true" data-category="optical" data-year="2024" data-tags="eccv 2024 workshop hdr video reconstruction diffusion">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ECCV 2024 W</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ECCV 2024 Workshop</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+              </div>
+              <h3 class="pub-title">Diffusion-Promoted HDR Video Reconstruction</h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, R. Gao, L. Wang, Z. Xiong</div>
+              <p class="pub-tldr">Leverages diffusion priors to refine noisy or motion-blurred HDR video frames as OOD samples (up to 15% LPIPS improvement).</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/ijcv_hdrdiff.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We investigate diffusion priors for HDR video reconstruction, treating noisy or motion-blurred frames as out-of-distribution samples for targeted refinement, and achieve up to 15% LPIPS improvements with cleaner temporal consistency.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="true" data-category="optical" data-year="2023" data-tags="acm mm 2023 image fusion dynamic network mgdn">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">ACM MM 2023</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">ACM MM 2023</span>
+                <span class="pub-badge pub-badge--role">1st Author</span>
+              </div>
+              <h3 class="pub-title">Mutual-Guided Dynamic Network for Image Fusion</h3>
+              <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, L. Wang, Z. Xiong</div>
+              <p class="pub-tldr">Couples dynamic convolution with mutual-information alignment for unified image fusion across 7 benchmarks and 5 modalities.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/acmmm23_mgdn.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We couple dynamic convolution with a mutual-information alignment loss to build a unified image fusion framework, reaching state-of-the-art across seven benchmarks spanning multi-focus, multi-exposure, RGB-infrared, RGB-depth, and HDR de-ghosting tasks.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="optical" data-year="2026" data-tags="ieee tci super-resolution blind arbitrary-scale degradation">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">IEEE TCI</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">IEEE TCI</span>
+              </div>
+              <h3 class="pub-title">Learning Continuous Degradation for Arbitrary-Scale Blind Super-Resolution</h3>
+              <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, J. Li, M. Yao, Z. Xiong</div>
+              <p class="pub-tldr">Models degradation as a continuous latent trajectory for arbitrary-scale blind super-resolution under unknown blur and noise.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/tci_arbsr.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We model degradation as a continuous latent trajectory, allowing a single network to handle arbitrary upscaling factors while restoring sharp details under unknown blur and noise.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="optical" data-year="2024" data-tags="ieee tci depth super-resolution planar guided">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">IEEE TCI</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">IEEE TCI</span>
+              </div>
+              <h3 class="pub-title">Learning Piece-wise Planar Representation for Guided Depth Super-Resolution</h3>
+              <div class="pub-authors">R. Xu, M. Yao, <strong>Y. Guan</strong>, Z. Xiong</div>
+              <p class="pub-tldr">Learns piece-wise planar priors to preserve sharp geometric boundaries and suppress texture-copy artifacts in guided depth completion.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/tci_ruikang.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We learn piece-wise planar representations to guide depth super-resolution, preserving geometric boundaries and suppressing texture-copy artifacts in guided depth completion.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="pub-card" data-selected="false" data-first="false" data-category="optical" data-year="2024" data-tags="ieee tip all-in-one image restoration degradation ndr">
+            <div class="pub-compact-venue">
+              <span class="pub-venue">IEEE TIP</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="pub-venue">IEEE TIP</span>
+              </div>
+              <h3 class="pub-title">Neural Degradation Representation Learning for All-In-One Image Restoration</h3>
+              <div class="pub-authors">M. Yao, R. Xu, <strong>Y. Guan</strong>, J. Huang, Z. Xiong</div>
+              <p class="pub-tldr">Learns a shared degradation-aware neural prior enabling one unified network to adapt across noise, haze, rain, blur, and compression.</p>
+              <div class="pub-actions">
+                <button type="button" class="pub-fig-btn" data-fig-src="images/thumbnails/tip_allinone.png">Figure</button>
+              </div>
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <p class="pub-desc">
+                  We train a shared degradation-aware prior for all-in-one image restoration, enabling a single model to adapt to diverse noise, blur, and compression scenarios with strong quantitative and visual quality.
+                </p>
+              </details>
+            </div>
+          </article>
         </div>
-      </div>
 
-      <div class="pub-card" data-category="physic">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2026</span>
-          <h3 class="pub-title">Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion</h3>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We perform diffusion over spherical neural fields with latent sampling, enabling explicit control
-            over viewpoint, field of view, and output resolution to generate perspective, panoramic, and
-            fisheye imagery with sharply improved texture detail and geometric consistency.
-          </p></details>
+        <div class="pub-archive-cta">
+          <span>Looking for earlier works in computational photography, HDR video, and restoration?</span>
+          <button type="button" data-open-archive>Browse all 18 publications &rarr;</button>
         </div>
-      </div>
+      </section>
 
-      <div class="pub-card" data-category="physic">
-        <div class="pub-body">
-          <span class="pub-venue">Preprint</span>
-          <h3 class="pub-title">Pano-OPSD: Scaling Panorama Generation via On-Policy Self-Distillation</h3>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We scale panorama generation with large-scale text-image data by extending on-policy
-            self-distillation: a perspective-image-conditioned panorama generator serves as its own teacher,
-            transferring rich semantics and complex visual textures from web-scale text-image data to
-            panorama generation. Four-step generation already surpasses fifty-step quality, with scaling
-            experiments ongoing.
-          </p></details>
+      <!-- Education -->
+      <section class="section" id="background">
+        <h2 class="section-title">Education</h2>
+        <div class="entry">
+          <img class="entry-icon" src="images/icon/ustc.png" alt="USTC logo" loading="lazy">
+          <div class="entry-content">
+            <div class="entry-header">
+              <span class="entry-org">University of Science and Technology of China</span>
+              <span class="entry-date">2022 – 2027 (expected)</span>
+            </div>
+            <div class="entry-role">Ph.D. Candidate in Information and Communication Engineering (Advisor: Prof. Zhiwei Xiong)</div>
+            <div class="entry-detail">National Scholarship; SZSE Scholarship</div>
+          </div>
         </div>
-      </div>
-
-      <div class="pub-group" data-category="optical">Optical</div>
-
-      <div class="pub-card highlight" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">CVPR 2026</span>
-          <h3 class="pub-title">FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, C. Chen, Y. Liao, D. Song, F. Song, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We introduce FastGaMer, a structured inverse tone mapping framework that reconstructs per-channel
-            color gain maps to jointly restore compressed dynamic range and wide color gamut from locally
-            tone-mapped SDR inputs. Local and global degradations are inverted separately via dynamic bilateral
-            grids and learnable 3D LUTs, with all high-resolution operations being network-free. FastGaMer
-            outperforms prior lightweight ITM methods by +1.4 dB PQ-PSNR while reducing runtime by 70%,
-            processing 4K images in only 6.2 ms.
-          </p></details>
+        <div class="entry">
+          <img class="entry-icon" src="images/icon/neu.png" alt="NEU logo" loading="lazy">
+          <div class="entry-content">
+            <div class="entry-header">
+              <span class="entry-org">Northeastern University</span>
+              <span class="entry-date">2018 – 2022</span>
+            </div>
+            <div class="entry-role">B.Eng. in Automation</div>
+            <div class="entry-detail">National Scholarship; First-Class Academic Scholarship</div>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div class="pub-card highlight" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">ACM MM 2023</span>
-          <h3 class="pub-title">Mutual-Guided Dynamic Network for Image Fusion</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, L. Wang, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We couple dynamic convolution with a mutual-information alignment loss to build a unified image
-            fusion framework, reaching state-of-the-art across seven benchmarks spanning multi-focus,
-            multi-exposure, RGB-infrared, RGB-depth, and HDR de-ghosting tasks.
-          </p></details>
+      <!-- Experience -->
+      <section class="section">
+        <h2 class="section-title">Experience</h2>
+        <div class="entry">
+          <img class="entry-icon" src="images/icon/kling.webp" alt="Kling AI logo" loading="lazy">
+          <div class="entry-content">
+            <div class="entry-header">
+              <span class="entry-org">Kling AI</span>
+              <span class="entry-date">2025.12 – Present</span>
+            </div>
+            <div class="entry-role">Research Intern, AI Infrastructure</div>
+            <div class="entry-detail">Diffusion preference alignment (ICLR 2027, in submission); agentic long video understanding (ECCV 2026, accepted); omni-modal affective self-distillation</div>
+          </div>
         </div>
-      </div>
+        <div class="entry">
+          <img class="entry-icon" src="images/icon/huawei.jpeg" alt="Huawei logo" loading="lazy">
+          <div class="entry-content">
+            <div class="entry-header">
+              <span class="entry-org">Huawei Noah's Ark Lab</span>
+              <span class="entry-date">2025.07 – 2025.11</span>
+            </div>
+            <div class="entry-role">Research Intern</div>
+            <div class="entry-detail">On-device high-resolution inverse tone mapping &amp; RAW restoration (CVPR 2026), deployed in product with one granted patent</div>
+          </div>
+        </div>
+      </section>
 
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">ICLR 2025</span>
-          <h3 class="pub-title">Learning Gain Map for Inverse Tone Mapping</h3>
-          <div class="pub-authors">Y. Liao, <strong>Y. Guan</strong>, R. Xu, J. Li, S. Sun, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We present the first inverse tone mapping model that directly learns gain maps, together with
-            synthetic and real benchmark datasets, demonstrating gains of up to 2.7 dB PSNR over previous
-            inverse tone mapping networks.
-          </p></details>
-        </div>
-      </div>
+      <!-- Honors & Awards -->
+      <section class="section">
+        <h2 class="section-title">Honors &amp; Awards</h2>
+        <ul class="awards-list">
+          <li><strong>National Scholarship (Graduate)</strong> – 2024</li>
+          <li><strong>National Scholarship (Undergraduate)</strong> – 2020</li>
+          <li>First-Class Scholarships – 2019, 2021, 2022, 2023, 2024</li>
+          <li>IELTS 7.0, GRE 325 (Math: 170, Verbal: 155)</li>
+          <li>National Bronze Award, China "Internet+" Innovation Competition – 2021</li>
+          <li>National First Prize, China Collegiate Computer Design Competition – 2021</li>
+          <li>UG2+ Challenge, 4th Place (Atmospheric Turbulence) – 2023</li>
+          <li>MIPI Challenge, 4th Place (RGBW Fusion and Denoising) – 2022</li>
+          <li>Honorable Mention, Mathematical Contest in Modeling (MCM) – 2021</li>
+        </ul>
+      </section>
+    </main>
 
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">ACM TOMM</span>
-          <h3 class="pub-title">EdiTor: Edge-guided Transformer for Ghost-free HDR Imaging</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, J. Huang, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We use image gradients as illumination-invariant cues to guide transformer self-attention,
-            making cross-exposure correspondence robust and ghost-free, and deliver state-of-the-art
-            quantitative and perceptual HDR results on three public benchmarks.
-          </p></details>
-        </div>
-      </div>
-
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">CVPR 2026</span>
-          <h3 class="pub-title">RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion</h3>
-          <div class="pub-authors">P. Liu, J. Xia*, <strong>Y. Guan</strong>, Y. Li, Z. Lang, R. Xu, C. Chen, D. Song, F. Song, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We propose RawMetaDiff, a generative diffusion framework for extreme low-light Raw image restoration
-            from dual-exposure inputs guided by Raw metadata. Two complementary mechanisms&mdash;Meta-Assistant
-            Color Transfer for global color consistency and Meta-Normed Cross Attention for robust
-            cross-exposure correspondence&mdash;enable high-fidelity detail recovery and color preservation.
-            Extensive experiments on both synthetic and a newly collected 1K real-world dual-exposure dataset
-            demonstrate significant improvements over existing methods.
-          </p></details>
-        </div>
-      </div>
-
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">ECCV 2024 Workshop</span>
-          <h3 class="pub-title">Diffusion-Promoted HDR Video Reconstruction</h3>
-          <div class="pub-authors"><strong>Y. Guan</strong>, R. Xu, M. Yao, R. Gao, L. Wang, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We investigate diffusion priors for HDR video reconstruction, treating noisy or motion-blurred
-            frames as out-of-distribution samples for targeted refinement, and achieve up to 15% LPIPS
-            improvements with cleaner temporal consistency.
-          </p></details>
-        </div>
-      </div>
-
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TCI</span>
-          <h3 class="pub-title">Learning Continuous Degradation for Arbitrary-Scale Blind Super-Resolution</h3>
-          <div class="pub-authors">J. Xia, <strong>Y. Guan</strong>, R. Xu, J. Li, M. Yao, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We model degradation as a continuous latent trajectory, allowing a single network to handle
-            arbitrary upscaling factors while restoring sharp details under unknown blur and noise.
-          </p></details>
-        </div>
-      </div>
-
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TCI</span>
-          <h3 class="pub-title">Learning Piece-wise Planar Representation for Guided Depth Super-Resolution</h3>
-          <div class="pub-authors">R. Xu, M. Yao, <strong>Y. Guan</strong>, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We learn piece-wise planar representations to guide depth super-resolution, preserving geometric
-            boundaries and suppressing texture-copy artifacts in guided depth completion.
-          </p></details>
-        </div>
-      </div>
-
-      <div class="pub-card" data-category="optical">
-        <div class="pub-body">
-          <span class="pub-venue">IEEE TIP</span>
-          <h3 class="pub-title">Neural Degradation Representation Learning for All-In-One Image Restoration</h3>
-          <div class="pub-authors">M. Yao, R. Xu, <strong>Y. Guan</strong>, J. Huang, Z. Xiong</div>
-          <details class="abstract"><summary>Abstract</summary><p class="pub-desc">
-            We train a shared degradation-aware prior for all-in-one image restoration, enabling a single
-            model to adapt to diverse noise, blur, and compression scenarios with strong quantitative and
-            visual quality.
-          </p></details>
-        </div>
-      </div>
+    <!-- Visitor Map Slot (auto-activated when mapmyvisitorsSrc or clustrmapsSrc is set in analytics-config.js) -->
+    <section class="visitor-panel" id="visitor-panel" aria-label="Visitor geography" hidden>
+      <p class="visitor-panel-label">Visitors</p>
+      <div class="visitor-map-mount" id="visitor-map-mount"></div>
     </section>
 
-    <!-- Education -->
-    <section class="section" id="background">
-      <h2 class="section-title">Education</h2>
-      <div class="entry">
-        <img class="entry-icon" src="images/icon/ustc.png" alt="USTC">
-        <div class="entry-content">
-          <div class="entry-header">
-            <span class="entry-org">University of Science and Technology of China</span>
-            <span class="entry-date">2022 – 2027 (expected)</span>
-          </div>
-          <div class="entry-role">Ph.D. Candidate in Information and Communication Engineering (Advisor: Prof. Zhiwei Xiong)</div>
-          <div class="entry-detail">National Scholarship; SZSE Scholarship</div>
-        </div>
-      </div>
-      <div class="entry">
-        <img class="entry-icon" src="images/icon/neu.png" alt="NEU">
-        <div class="entry-content">
-          <div class="entry-header">
-            <span class="entry-org">Northeastern University</span>
-            <span class="entry-date">2018 – 2022</span>
-          </div>
-          <div class="entry-role">B.Eng. in Automation</div>
-          <div class="entry-detail">National Scholarship; First-Class Academic Scholarship</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section">
-      <h2 class="section-title">Experience</h2>
-      <div class="entry">
-        <img class="entry-icon" src="images/icon/kling.webp" alt="Kling AI">
-        <div class="entry-content">
-          <div class="entry-header">
-            <span class="entry-org">Kling AI</span>
-            <span class="entry-date">2025.12 – Present</span>
-          </div>
-          <div class="entry-role">Research Intern, AI Infrastructure</div>
-          <div class="entry-detail">Diffusion preference alignment (ICLR 2027, in submission); agentic long video understanding (ECCV 2026, accepted)</div>
-        </div>
-      </div>
-      <div class="entry">
-        <img class="entry-icon" src="images/icon/huawei.jpeg" alt="Huawei">
-        <div class="entry-content">
-          <div class="entry-header">
-            <span class="entry-org">Huawei Noah's Ark Lab</span>
-            <span class="entry-date">2025.07 – 2025.11</span>
-          </div>
-          <div class="entry-role">Research Intern</div>
-          <div class="entry-detail">On-device high-resolution image processing system, deployed in product with one granted patent</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Honors & Awards -->
-    <section class="section">
-      <h2 class="section-title">Honors &amp; Awards</h2>
-      <ul class="awards-list">
-        <li><strong>National Scholarship (Graduate)</strong> – 2024</li>
-        <li><strong>National Scholarship (Undergraduate)</strong> – 2020</li>
-        <li>First-Class Scholarships – 2019, 2021, 2022, 2023, 2024</li>
-        <li>IELTS 7.0, GRE 325 (Math: 170, Verbal: 155)</li>
-        <li>National Bronze Award, China "Internet+" Innovation Competition – 2021</li>
-        <li>National First Prize, China Collegiate Computer Design Competition – 2021</li>
-        <li>UG2+ Challenge, 4th Place (Atmospheric Turbulence) – 2023</li>
-        <li>MIPI Challenge, 4th Place (RGBW Fusion and Denoising) – 2022</li>
-        <li>Honorable Mention, Mathematical Contest in Modeling (MCM) – 2021</li>
-      </ul>
-    </section>
-
-  </main><footer class="site-footer"><span>Yuanshen Guan · University of Science and Technology of China</span><a href="#top">Back to top ↑</a></footer>
+    <footer class="site-footer">
+      <span>Yuanshen Guan · University of Science and Technology of China</span>
+      <a href="#top">Back to top &uarr;</a>
+    </footer>
   </div>
+
+  <!-- Native Figure Lightbox -->
+  <dialog class="figure-lightbox" id="figure-lightbox" aria-label="Publication figure preview">
+    <div class="lightbox-header">
+      <p class="lightbox-title"></p>
+      <button type="button" class="lightbox-close" aria-label="Close preview">Close &times;</button>
+    </div>
+    <img class="lightbox-img" src="" alt="">
+  </dialog>
 </body>
 
 </html>
